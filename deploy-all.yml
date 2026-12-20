@@ -1,0 +1,15 @@
+# Master deployment playbook for all servers on fresh site.
+
+# Config and deploy DNS servers
+- name: Deploy | Run DNS role.
+  hosts: dns_servers
+  become: true
+  roles:
+    - dns_servers
+
+# Config and deploy Vault server
+- name: Deploy | Run Vault role.
+  hosts: vault_servers
+  become: true
+  roles:
+    - vault_servers

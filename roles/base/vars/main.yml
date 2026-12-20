@@ -1,0 +1,6 @@
+# roles/base/vars/main.yml
+# All base variables.
+
+# Must be full path. Can't use ~
+ansible_dir: /home/dbegin/code/ansible
+vault_secrets_dir: /home/dbegin/code/secrets
